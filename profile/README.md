@@ -1,4 +1,4 @@
-# Welcome to our corner👋
+# Welcome to my corner👋
 
 [Summa Cogni](https://www.summacogni.com) is a small company releasing high quality open source hardware for the benefit of all.
 
